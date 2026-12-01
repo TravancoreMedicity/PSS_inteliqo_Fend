@@ -277,7 +277,7 @@ const OnObservationRequest = React.lazy(() => import('./views/LeaveManagement/On
 const MonthlySalaryProcess = React.lazy(() => import('./views/Attendance/SalaryProcess/MonthlySalaryProcess'))
 const ProcessedSalaryReport = React.lazy(() => import('./views/Attendance/SalaryProcess/ProcessedSalaryReport'))
 const menuCreation = React.lazy(() => import('./views/Master/MenuCreationMaster/MenuCreation'))
-const OvertimeReport = React.lazy(() => import('./views/HrReports/OvertimeReport/OvertimeReport'))
+const OvertimeReport = React.lazy(() => import('./views/HrReports/OvertimeReport/OTReport'))
 
 const routes = [
 
